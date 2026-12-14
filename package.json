@@ -1,6 +1,6 @@
 {
   "name": "com.github.sayamame-beans.upload-without-precheck",
-  "version": "1.0.3",
+  "version": "1.1.0",
   "displayName": "Upload without pre-check",
   "author": {
     "name": "Sayamame-beans",
@@ -9,8 +9,8 @@
   "url": "https://github.com/Sayamame-beans/Upload-without-preCheck",
   "repo": "https://sayabeans.github.io/vpm/index.json",
   "vpmDependencies": {
-    "com.vrchat.avatars": ">=3.4.2 <3.9.0"
+    "com.vrchat.avatars": ">=3.8.1"
   },
-  "description": "Add a menuitem to Upload an avatar without pre-check.",
-  "unity": "2019.4"
+  "description": "SDK 3.8.1以降、本パッケージは不要です! | Since VRChat SDK 3.8.1, this package is no longer needed and is obsolete!",
+  "unity": "2022.3"
 }

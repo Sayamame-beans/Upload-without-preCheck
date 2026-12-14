@@ -1,9 +1,6 @@
 {
     "name": "com.github.sayamame-beans.upload-without-precheck",
-    "references": [
-        "VRC.SDK3A.Editor",
-        "VRC.SDKBase.Editor"
-    ],
+    "references": [],
     "includePlatforms": [
         "Editor"
     ],
