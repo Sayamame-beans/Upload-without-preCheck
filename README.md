@@ -1,4 +1,16 @@
 # Upload without pre-check
+
+> [!WARNING]
+> VRChat SDK 3.8.1以降、アバターがビルド前チェックの時点でHard Limitに引っ掛かっていても、そのままアップロードを試みることが出来るようになりました。\
+> また、SDK 3.9.0未満からの新規アバターのアップロードは制限されました。(2025/12/13時点)\
+> そのため、このツールはもはやメンテナンスされておらず、利用は非推奨です。\
+> (Upload without pre-check v1.1.0ではアップロード機能が削除されています)
+>
+> Since VRChat SDK 3.8.1, attempts to upload are now possible even if the avatar is over the Hard Limit at pre-build check.\
+> Also, uploading new avatars from SDK versions prior to 3.9.0 is restricted. (As of 2025/12/13)\
+> Therefore, this tool is no longer maintained and its use is not recommended.\
+> (Upload function has been removed in Upload without pre-check v1.1.0)
+
 ## 日本語説明
 VRCSDKのビルド前チェックをスキップしてアバターをアップロードするためのメニュー項目を追加するツールです。
 
@@ -17,6 +29,9 @@ Android向けにビルドしたい場合などにおいて、AAO等の非破壊�
 3. ヒエラルキーでアバターを選択します
 4. アバターのオブジェクトを右クリックしてメニューを開きます
 5. `[VRChat] Upload without pre-check`をクリックします
+
+> [!NOTE]
+> アップロード処理中の進捗は表示されません。処理が完了するとダイアログが表示されます。
 
 ### なぜこのツールが存在するのですか?
 以下をご覧ください。
@@ -42,6 +57,9 @@ Add a menuitem to Upload an avatar without pre-check.
 3. Select your avatar in Hierarchy
 4. Right-click the avatar GameObject to open menu
 5. Click `[VRChat] Upload without pre-check`
+
+> [!NOTE]
+> There is no progress indicator for the upload process, but a dialog will appear when the process is complete.
 
 ### Why does this tool exist?
 See below.
